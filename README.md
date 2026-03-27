@@ -1,5 +1,4 @@
-# matmul-hardware-exploration
-
+ 
 # MatMul Hardware Exploration
 
 ## Why I made this
